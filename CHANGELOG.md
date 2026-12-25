@@ -2,6 +2,10 @@
 
 Original project code is licensed under Apache-2.0. Upstream notices are retained in `licenses/` and included in container images.
 
+## v0.1.4
+
+- Update the bundled Traefik base to 3.8.3. Cache policies and storage adapters remain unchanged.
+
 ## v0.1.3
 
 - Opt-in per-rule `varyHeaders: [Accept-Encoding]` support, with distinct raw header keys for gzip and identity representations.
