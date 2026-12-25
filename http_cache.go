@@ -19,7 +19,7 @@ import (
 	"github.com/modulairy/traefik-http-cache/internal/store"
 )
 
-const Version = "0.1.3"
+const Version = "0.1.4"
 
 type entry struct {
 	Header     http.Header

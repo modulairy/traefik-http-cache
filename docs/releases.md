@@ -1,5 +1,9 @@
 # Releases
 
+## v0.1.4
+
+The `v0.1.4-traefik-v3.8` image bundles Traefik 3.8.3. The plugin configuration remains unchanged. Verify the published digest on Linux AMD64 and ARM64 before deployment.
+
 ## v0.1.3
 
 Adds opt-in Accept-Encoding variants for public assets and conservative handling of changed 304 metadata. Source tag: `v0.1.3`. Bundled image: `v0.1.3-traefik-v3.7`; the pinned Traefik base remains 3.7.16. The existing native AMD64/ARM64 validation and exact published-image checks must pass before the release job creates the GitHub Release.
